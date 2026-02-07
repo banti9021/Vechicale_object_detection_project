@@ -26,7 +26,7 @@ def predict_image(img_path, project_name="outputs"):
         conf=0.4
     )
 
-    # ✅ YOLO v8 actual save directory
+    #  YOLO v8 actual save directory
     save_dir = results[0].save_dir
 
     output_img_path = os.path.join(
