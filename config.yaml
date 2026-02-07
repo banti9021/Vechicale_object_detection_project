@@ -1,0 +1,14 @@
+paths:
+  input_dir: "E:/object_detection/ai_customer_intelligence/data/archive (13)"
+  working_dir: "E:/object_detection/ai_customer_intelligence/models/working/yolo_dataset"
+  results_dir: "E:/object_detection/ai_customer_intelligence/models/working/training_results"
+  model_path: "artifacts/model/best.pt"
+
+training:
+  epochs: 3
+  batch: 16
+  imgsz: 640
+  run_name: yolov8n_augmented
+
+classes:
+  names: ["Ambulance", "Bus", "Car", "Motorcycle", "Truck"]

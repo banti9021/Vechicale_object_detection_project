@@ -1,0 +1,11 @@
+names:
+- Ambulance
+- Bus
+- Car
+- Motorcycle
+- Truck
+nc: 5
+path: E:\object_detection\ai_customer_intelligence\models\working\yolo_dataset
+test: images/test
+train: images/train
+val: images/valid
